@@ -53,6 +53,46 @@ public class SuperMarket {
     }
 
     /**
+     * Methode buyBread
+     * Roept de buyItem-methode aan om brood te kopen.
+     *
+     * @param amount Het aantal broden dat gekocht moet worden
+     */
+    public void buyBread(int amount) {
+        buyItem(this.bread, amount);
+    }
+
+    /**
+     * Methode buyFruit
+     * Roept de buyItem-methode aan om fruit te kopen.
+     *
+     * @param amount Het aantal fruitstukken dat gekocht moet worden
+     */
+    public void buyFruit(int amount) {
+        buyItem(this.fruit, amount);
+    }
+
+    /**
+     * Methode buyCheese
+     * Roept de buyItem-methode aan om kaas te kopen.
+     *
+     * @param amount Het aantal kazen dat gekocht moet worden
+     */
+    public void buyCheese(int amount) {
+        buyItem(this.cheese, amount);
+    }
+
+    /**
+     * Methode buyToiletPaper
+     * Roept de buyItem-methode aan om toiletpapier te kopen.
+     *
+     * @param amount Het aantal pakken toiletpapier dat gekocht moet worden
+     */
+    public void buyToiletPaper(int amount) {
+        buyItem(this.toiletPaper, amount);
+    }
+
+    /**
      * Getter-methode voor brood.
      * @return Het product brood
      */
