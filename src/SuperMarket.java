@@ -27,11 +27,18 @@ public class SuperMarket {
      * @param cheese       Het product kaas
      * @param toiletPaper  Het product toiletpapier
      */
+//    public SuperMarket(Product bread, Product fruit, Product cheese, Product toiletPaper) {
+//        this.bread = bread;
+//        this.fruit = fruit;
+//        this.cheese = cheese;
+//        this.toiletPaper = toiletPaper;
+//    }
+    //Bonus.
     public SuperMarket(Product bread, Product fruit, Product cheese, Product toiletPaper) {
-        this.bread = bread;
-        this.fruit = fruit;
-        this.cheese = cheese;
-        this.toiletPaper = toiletPaper;
+        this.bread = (bread != null) ? bread : new Product("fake-bread", 0, 0);
+        this.fruit = (fruit != null) ? fruit : new Product("fake-fruit", 0, 0);
+        this.cheese = (cheese != null) ? cheese : new Product("fake-cheese", 0, 0);
+        this.toiletPaper = (toiletPaper != null) ? toiletPaper : new Product("fake-toiletPaper", 0, 0);
     }
 
     public void buyItem(Product product, int amount) {
